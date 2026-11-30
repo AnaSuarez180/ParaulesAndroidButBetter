@@ -1,19 +1,6 @@
-# Paraules — demo Android
+# Paraules Demo, aplicatiu fet per Jordi i Anna.
 
-Aplicación sencilla de comunicación para móvil, hecha con Kotlin y Jetpack Compose a partir del diseño `Pantalla2Movil` de Figma.
+Aquesta petita aplicació consisteix a ensenyar i construir frases amb sentit per a persones amb dificultats motores.
 
-## Abrir en Android Studio
+* La unica pantalla està formada per 2 frames importants, el primer és un diccionari petitó de 300 paraules (només substantius), ordenats per categories, en el frame de l'esquerra obtenim la llista amb les paraules seleccionades per l'usuari, en aquest mateix frame podem esborrar o moure les paraules, també tenim 3 botons en la part inferior dreta que tenen la funció de netejar (Treu les paraules seleccionades), copiar (exporta un porta-retalls) i finalitzar que porta a la 3 pantalla.
 
-1. Abre esta carpeta con **Open**.
-2. Deja que Gradle sincronice el proyecto.
-3. Ejecuta la configuración `app` en un móvil o emulador. La aplicación se abre en horizontal.
-
-## Funcionamiento
-
-- La pantalla principal contiene dos paneles.
-- El panel izquierdo muestra las 16 categorías. Al tocar una, aparecen sus palabras y un botón inferior permite volver a las categorías.
-- Las categorías y sus palabras se muestran en listas desplazables. El diccionario incluye 300 sustantivos catalanes.
-- Las palabras elegidas aparecen en orden en el panel derecho. Al tocar una palabra elegida otra vez, se quita de la selección.
-- Se pueden seleccionar hasta 10 palabras. El botón de papelera limpia la selección y vuelve a las categorías.
-
-La aplicación usa la tipografía Atkinson Hyperlegible y conserva previews de los modos de categorías, palabras y selección.
